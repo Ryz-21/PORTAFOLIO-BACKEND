@@ -1,8 +1,0 @@
-# Copia este archivo a `.dev.vars` para desarrollo local.
-# `.dev.vars` esta en .gitignore: NUNCA lo subas al repo.
-#
-# Para produccion usa:  npx wrangler secret put RESEND_API_KEY
-
-RESEND_API_KEY=pega_tu_key_de_resend_aqui
-MAIL_FROM=no-reply@leovaldiviasuasnabar.dev
-ADMIN_EMAIL=leovaldiviasuasnabar@gmail.com
