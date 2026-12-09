@@ -20,7 +20,7 @@ RATE_LIMIT_WINDOW_SECONDS = "3600"
 [[d1_databases]]
 binding = "DB"
 database_name = "portafolio-db"
-database_id = "REEMPLAZA_CON_TU_DATABASE_ID"
+database_id = "1ab016ef-d773-42a3-83bd-92abcd7cfaf0"
 migrations_dir = "migrations"
 
 # (Opcional) KV para rate limit distribuido.
