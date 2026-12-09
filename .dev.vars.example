@@ -3,6 +3,6 @@
 #
 # Para produccion usa:  npx wrangler secret put RESEND_API_KEY
 
-RESEND_API_KEY=re_PEGA_AQUI_TU_KEY_NUEVA
+RESEND_API_KEY=pega_tu_key_de_resend_aqui
 MAIL_FROM=no-reply@leovaldiviasuasnabar.dev
 ADMIN_EMAIL=leovaldiviasuasnabar@gmail.com
