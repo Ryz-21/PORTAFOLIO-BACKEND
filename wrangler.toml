@@ -1,0 +1,30 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "portafolio-backend-hono"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+[vars]
+MAIL_FROM = "no-reply@leovaldiviasuasnabar.dev"
+ADMIN_EMAIL = "leovaldiviasuasnabar@gmail.com"
+ALLOWED_ORIGINS = "https://leovaldiviasuasnabar.dev,https://freelance.leovaldiviasuasnabar.dev,http://localhost:3000,http://localhost:5173"
+RATE_LIMIT_MAX = "5"
+RATE_LIMIT_WINDOW_SECONDS = "3600"
+
+# Base de datos D1.
+# 1) Crea la base:  npx wrangler d1 create portafolio-db
+# 2) Copia el database_id que te devuelve y reemplaza el valor de abajo.
+[[d1_databases]]
+binding = "DB"
+database_name = "portafolio-db"
+database_id = "REEMPLAZA_CON_TU_DATABASE_ID"
+migrations_dir = "migrations"
+
+# (Opcional) KV para rate limit distribuido.
+# Sin esto, el limite funciona en memoria por isolate (suficiente para un portafolio).
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "REEMPLAZA_CON_TU_KV_ID"
